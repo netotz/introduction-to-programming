@@ -23,7 +23,7 @@ text = "text"
 is_thursday = True
 is_friday = False
 
-# data types:
+# basic data types:
 # - integer (1,0, etc)
 # - floats (1.1, 0.8)
 # - string ("abc")
