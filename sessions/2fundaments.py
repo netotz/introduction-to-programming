@@ -6,7 +6,7 @@ and to document objects, functions, etc.
 """
 
 
-def subtract_nums(num1, num2):
+def subtract_nums(num1: int, num2: int) -> None:
     """
     homework #1
 
