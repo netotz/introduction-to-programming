@@ -5,6 +5,9 @@ the previous 2 numbers are added for the next number
 f = 0 1 1 2 3 5 8 13 21 34 ...
 n = 0 1 2 3 4 5 6  7  8  9 ... (index)
 
+sequences of numbers -> general
+Fibonacci -> particular
+
 Ikernacci
 starts with 1 and 1 and 1
 the previous 3 numbers are added
@@ -53,7 +56,7 @@ def get_nth_fibonnaci(nth: int) -> int:
 # recursion is when a function calls itself,
 # or depends on the results of calling itself with different arguments
 
-fibnum = get_nth_fibonnaci(6)
+fibnum = get_nth_fibonnaci(100)
 print(fibnum)
 
 """
